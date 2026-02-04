@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: password-reset-server
+    env: node
+    rootDir: server
+    buildCommand: ""
+    startCommand: "npm start"
+    plan: free
+    autoDeploy: true
